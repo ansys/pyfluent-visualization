@@ -1,22 +1,22 @@
 repos:
 
 - repo: https://github.com/psf/black-pre-commit-mirror
-  rev: 26.10.1
+  rev: a5439e9af2ff9371297bb1a76a01b8ad17989b88  # frozen: 26.10.1
   hooks:
   - id: black
 
 - repo: https://github.com/pycqa/isort
-  rev: 10.0.0b2
+  rev: eb62da318ea543b82340f3d0a52bc0509c7e626e  # frozen: 10.0.0b3
   hooks:
   - id: isort
 
 - repo: https://github.com/PyCQA/flake8
-  rev: 7.5.0
+  rev: 960c1d286190804104f7255b97da034446fdaac3  # frozen: 7.5.0
   hooks:
   - id: flake8
 
 - repo: https://github.com/codespell-project/codespell
-  rev: v2.4.3
+  rev: 57b21406f092110c18776e39b0bda50d37c945c8  # frozen: v2.4.3
   hooks:
   - id: codespell
     exclude: "pyproject.toml"
@@ -29,7 +29,7 @@ repos:
 #     exclude: "tests/"
 
 - repo: https://github.com/ansys/pre-commit-hooks
-  rev: v0.8.1
+  rev: 5040e1fffc2867225e12b55a15e11d207663f1a6  # frozen: v0.8.4
   hooks:
     - id: add-license-headers
       args:
