@@ -27,7 +27,7 @@ import warnings
 from ansys.fluent.core._variable_strategies import (
     FluentFieldDataNamingStrategy as naming_strategy,
 )
-from ansys.fluent.core.execution.session.session import _get_active_session
+from ansys.fluent.core.execution import _get_active_session
 from ansys.units import VariableDescriptor
 
 from ansys.fluent.visualization.graphics import Graphics
