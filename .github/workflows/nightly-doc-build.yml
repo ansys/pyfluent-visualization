@@ -5,9 +5,13 @@ on:
     - cron:  '0 4 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: read
-  packages: read
+  packages: read # Pull Fluent image from GitHub Container Registry.
 
 env:
   DOCUMENTATION_CNAME: 'visualization.fluent.docs.pyansys.com'
@@ -88,7 +92,7 @@ jobs:
     name: "Deploy development documentation"
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: write # Publish development documentation.
     needs: [ nightly_docs_build ]
     steps:
       - name: "Deploy the development documentation"
