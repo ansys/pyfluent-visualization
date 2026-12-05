@@ -216,7 +216,7 @@ interacting with the graphics window. By registering the window with ``EventsMan
 you can dynamically update graphics during runtime and create animations.
 
 The following example demonstrates how to update multiple graphics windows
-(contour_window, xy_plot_window, and monitor_window) during different solution
+(``contour_window``, ``xy_plot_window``, and ``monitor_window``) during different solution
 stages. Graphics updates occur:
 
 - During solution initialization
