@@ -4,7 +4,7 @@ updates:
     cooldown:
       default-days: 10 # Fallback cooldown if no specific rule applies
     directory: "/requirements" # Location of package manifests
-    insecure-external-code-execution: allow
+    insecure-external-code-execution: deny
     schedule:
       interval: "monthly"
     labels:
